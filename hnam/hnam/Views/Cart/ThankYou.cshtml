@@ -1,0 +1,117 @@
+﻿@model IEnumerable<dynamic>
+@{
+    ViewBag.Title = "Cảm ơn bạn đã đặt hàng!";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var order = ViewBag.Order;
+}
+
+<main class="thankyou-container">
+    <h1>🎉 Cảm ơn bạn đã đặt hàng!</h1>
+    <p>Mã đơn hàng của bạn: <strong>#@order.OrderID</strong></p>
+    <p>Ngày đặt: @order.OrderDate.ToString("dd/MM/yyyy HH:mm")</p>
+    <p>Tổng tiền: <strong>@order.TotalAmount.ToString("N0")₫</strong></p>
+
+    <h3>🛍️ Sản phẩm đã mua</h3>
+    <table class="thankyou-table">
+        <thead>
+            <tr>
+                <th>Hình ảnh</th>
+                <th>Tên sản phẩm</th>
+                <th>Số lượng</th>
+                <th>Giá</th>
+                <th>Tạm tính</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td><img src="~/Content/Images/Products/@item.ImageURL" width="70" /></td>
+                    <td>@item.ProductName</td>
+                    <td>@item.Quantity</td>
+                    <td>@Convert.ToDecimal(item.Price).ToString("N0")₫</td>
+                    <td>
+                        @{
+                            decimal price = Convert.ToDecimal(item.Price);
+                            int qty = Convert.ToInt32(item.Quantity);
+                            decimal subtotal = price * qty;
+                        }
+                        @subtotal.ToString("N0")₫
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="thankyou-actions">
+        <a href="@Url.Action("Index", "Home")" class="btn-home">🏠 Quay về trang chủ</a>
+        <a href="@Url.Action("MyProfile", "Account")" class="btn-profile">👤 Xem thông tin cá nhân</a>
+    </div>
+</main>
+
+
+<style>
+    .thankyou-container {
+        max-width: 900px;
+        margin: 60px auto;
+        background: #fff;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        text-align: center;
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    h1 {
+        color: #28a745;
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    h3 {
+        margin-top: 30px;
+        margin-bottom: 15px;
+    }
+
+    .thankyou-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+        .thankyou-table th, .thankyou-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .thankyou-table th {
+            background: #f8f9fa;
+        }
+
+    .btn-home, .btn-profile {
+        display: inline-block;
+        margin: 15px 8px;
+        padding: 10px 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: #fff;
+        font-weight: 600;
+    }
+
+    .btn-home {
+        background: #007bff;
+    }
+
+        .btn-home:hover {
+            background: #0069d9;
+        }
+
+    .btn-profile {
+        background: #28a745;
+    }
+
+        .btn-profile:hover {
+            background: #218838;
+        }
+</style>

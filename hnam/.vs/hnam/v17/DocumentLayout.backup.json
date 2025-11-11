@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\views\\account\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\account\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswD4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:27:38.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\CartController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:24:32.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\AccountViewModels.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "hnam\\Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv28AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:24:17.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwJcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T03:18:58.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAswMwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:10:04.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyProfile.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\MyProfile.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Account\\MyProfile.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\MyProfile.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Account\\MyProfile.cshtml",
+              "ViewState": "AgIAACQBAAAAAAAAAAAIwFMBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T03:07:43.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

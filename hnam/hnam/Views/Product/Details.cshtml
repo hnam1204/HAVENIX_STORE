@@ -1,0 +1,88 @@
+﻿@model hnam.Models.Products
+@{
+    ViewBag.Title = "Chi tiết sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@section Head {
+    <link href="~/Content/product.css" rel="stylesheet" />
+}
+
+<div class="product-page">
+    <div class="product-gallery">
+        @{
+            var imgPath = string.IsNullOrEmpty(Model.ImageURL)
+                ? Url.Content("~/Content/Images/no-image.png")
+                : Url.Content("~/Content/Images/Products/" + Model.ImageURL);
+        }
+        <img src="@imgPath" alt="@Model.ProductName" id="mainImage" />
+    </div>
+
+    <div class="product-info">
+        <h1 class="product-title">@Model.ProductName</h1>
+        <div class="product-price">@Model.Price.ToString("N0") ₫</div>
+
+        <!-- ✅ Chọn size -->
+        <div class="product-size">
+            <label>KÍCH THƯỚC</label>
+            <div class="size-options">
+                <button class="size-btn active" data-size="M">SIZE M</button>
+                <button class="size-btn" data-size="L">SIZE L</button>
+                <button class="size-btn" data-size="XL">SIZE XL</button>
+            </div>
+        </div>
+
+        <div class="product-notice">
+            <button class="add-to-cart" onclick="addToCart(@Model.ProductID)">🛒 Thêm vào giỏ</button>
+        </div>
+
+        <div class="product-description">
+            <h3>MÔ TẢ SẢN PHẨM</h3>
+            <div class="description-content">
+                <p><strong>XUẤT XỨ:</strong> VIỆT NAM</p>
+                <p><strong>PHÂN PHỐI BỞI:</strong> CÔNG TY TNHH HAVENIX</p>
+                <p><strong>CHI TIẾT:</strong> @Model.Description</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sizeButtons = document.querySelectorAll(".size-btn");
+            let selectedSize = "M";
+
+            // ✅ chọn size
+            sizeButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    sizeButtons.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    selectedSize = btn.dataset.size;
+                });
+            });
+
+            // ✅ thêm sản phẩm vào giỏ (không hiệu ứng bay)
+            window.addToCart = function (id) {
+                fetch('/Cart/AddToCart', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: `id=${id}&size=${encodeURIComponent(selectedSize)}`
+                })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.success) {
+                            alert(`🛒 Đã thêm sản phẩm (Size ${selectedSize}) vào giỏ hàng!`);
+                            const cartCount = document.getElementById("cartCount");
+                            if (cartCount && data.totalItems) {
+                                cartCount.textContent = data.totalItems;
+                            }
+                        } else {
+                            alert("❌ Không thể thêm vào giỏ hàng!");
+                        }
+                    })
+                    .catch(err => console.error("⚠️ Lỗi khi thêm giỏ hàng:", err));
+            };
+        });
+    </script>
+}
